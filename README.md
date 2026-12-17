@@ -2,7 +2,7 @@
 
 An SKSE plugin for Skyrim VR that gives helmets a real, three-dimensional visor you can see from the inside: shaped to the helmet you're wearing, with its eye slits and other openings cut out, raised and lowered by hand, lit by the game and with its own sounds.
 
-**Download and full description:** [Visor Overlay on Nexus Mods](NEXUS_LINK)
+**Download and full description:** [Visor Overlay on Nexus Mods](https://www.nexusmods.com/skyrimspecialedition/mods/202687)
 
 ## Building
 
